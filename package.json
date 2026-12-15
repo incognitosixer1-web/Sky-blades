@@ -1,0 +1,1 @@
+{"name":"sky-blades","version":"1.0.0","description":"Multiplayer sword fighting on floating islands","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=18"}}
